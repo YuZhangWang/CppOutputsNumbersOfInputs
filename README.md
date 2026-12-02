@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/21OutputsNumbersOfInputs` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppOutputsNumbersOfInputs`](https://github.com/YuZhangWang/CppOutputsNumbersOfInputs) |
-| 配套博客 | [Outputs Numbers Of Inputs](https://yuzhang.wang/project-cpp-outputs-numbers-of-inputs/) |
+| 配套博客 | [Outputs Numbers Of Inputs](https://yuzhang.wang/223-cpp-outputs-numbers-of-inputs/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Input(int* P, int N)
 
 ## 相关文章
 
-- 博客文章：[Outputs Numbers Of Inputs](https://yuzhang.wang/project-cpp-outputs-numbers-of-inputs/)
+- 博客文章：[Outputs Numbers Of Inputs](https://yuzhang.wang/223-cpp-outputs-numbers-of-inputs/)
 - GitHub 仓库：[CppOutputsNumbersOfInputs](https://github.com/YuZhangWang/CppOutputsNumbersOfInputs)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
